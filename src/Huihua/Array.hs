@@ -97,9 +97,9 @@ import Data.Ord
 import Data.Set qualified as Set
 import Data.Vector qualified as V
 import Data.Vector.Unboxed qualified as VU
-import Harpie.Array (Array (..))
-import Harpie.Array qualified as D
-import Harpie.Shape qualified as S
+import NumHask.Array (Array (..))
+import NumHask.Array qualified as D
+import NumHask.Array.Shape qualified as S
 import Huihua.Warning
 import Prelude hiding (ceiling, drop, floor, length, maximum, minimum, not, reverse, round, sin, sqrt, subtract, take)
 import Prelude qualified as P
@@ -107,7 +107,7 @@ import Prelude qualified as P
 -- $setup
 -- >>> :set -XOverloadedStrings
 -- >>> import Huihua.Array as A
--- >>> import Harpie.Array as D
+-- >>> import NumHask.Array as D
 -- >>> import Prettyprinter
 
 -- | Dyadic pervasive

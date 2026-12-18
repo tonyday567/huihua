@@ -6,7 +6,7 @@ module Huihua.Glyphs where
 import Data.ByteString (ByteString)
 import Data.Function ((&))
 import Data.Map.Strict qualified as Map
-import Harpie.Array qualified as D
+import NumHask.Array qualified as D
 import Huihua.ArrayU as U
 import Huihua.Stack
 import Huihua.Warning
@@ -15,7 +15,7 @@ import Prelude as P hiding (null)
 -- $setup
 -- >>> :set -XOverloadedStrings
 -- >>> import Huihua.Parse as P
--- >>> import Harpie.Array as A
+-- >>> import NumHask.Array as A
 
 data InputArity = Monadic | Dyadic deriving (Eq, Show)
 

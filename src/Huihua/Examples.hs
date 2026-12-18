@@ -10,7 +10,7 @@ import Data.Text (Text)
 -- >>> import Prelude
 -- >>> import Huihua.Examples
 -- >>> import Huihua.Parse as P
--- >>> import Harpie.Array as A
+-- >>> import NumHask.Array as A
 -- >>> import Data.List qualified as List
 -- >>> import Data.ByteString.Char8 qualified as C
 -- >>> import FlatParse.Basic

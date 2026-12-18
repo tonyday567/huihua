@@ -20,8 +20,8 @@ https://www.uiua.org/docs/
 import Prelude qualified
 import Prelude hiding ((.))
 import Prelude qualified as P
-import Harpie.Array qualified as D
-import Harpie.Shape qualified as Shape
+import NumHask.Array qualified as D
+import NumHask.Array.Shape qualified as Shape
 import Huihua.ArrayU as U
 import Huihua.Array qualified as A
 import Huihua.Stack

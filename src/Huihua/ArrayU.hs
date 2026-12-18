@@ -1,4 +1,4 @@
--- | Compatability layer between Harpie..Array and uiua arrays.
+-- | Compatability layer between NumHask.Array..Array and uiua arrays.
 --
 -- The main purpose is to change types from Double to Int and back as necessary. (all uiua arrays are doubles).
 module Huihua.ArrayU
@@ -107,8 +107,8 @@ import Data.Text (Text, pack, unpack)
 import Data.Text qualified as Text
 import Data.Tree qualified as Tree
 import GHC.Generics
-import Harpie.Array (Array (..))
-import Harpie.Array qualified as D
+import NumHask.Array (Array (..))
+import NumHask.Array qualified as D
 import Huihua.Array qualified as A
 import Huihua.Warning
 import Prettyprinter hiding (equals)
@@ -118,7 +118,7 @@ import Prelude qualified as P
 -- $setup
 -- >>> :set -XOverloadedStrings
 -- >>> import Huihua.Array as A
--- >>> import Harpie.Array as D
+-- >>> import NumHask.Array as D
 -- >>> import Prettyprinter
 -- >>> import Huihua.Parse
 

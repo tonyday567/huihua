@@ -19,8 +19,8 @@ import Data.List qualified as List
 import Data.Text (Text)
 import Data.Text qualified as T
 import Data.Text.Encoding (encodeUtf8)
-import Harpie.Array (Array)
-import Harpie.Array qualified as D
+import NumHask.Array (Array)
+import NumHask.Array qualified as D
 import Huihua.ArrayU
 import Huihua.Glyphs
 import Huihua.Stack as S

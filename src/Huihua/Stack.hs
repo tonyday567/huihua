@@ -10,7 +10,7 @@ import Prelude
 -- $setup
 -- >>> :set -XOverloadedStrings
 -- >>> import Huihua.Stack as S
--- >>> import Harpie.Array as A
+-- >>> import NumHask.Array as A
 
 newtype Stack
   = Stack {stackList :: [ArrayU]}
